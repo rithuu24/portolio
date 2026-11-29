@@ -1,16 +1,33 @@
-# React + Vite
+# Haritha S. — AI & ML Engineer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A Netflix-inspired developer portfolio showcasing AI/ML engineering projects, research publications, and industry experience (Zoho Corporation, MNRE/NIC, ICSTEM 2026).
 
-Currently, two official plugins are available:
+**Live Site:** https://rithuu24.github.io/portolio/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Highlights
 
-## React Compiler
+- **Cinematic Preloader:** Web Audio API synthesized intro and GSAP ribbon animation.
+- **Interactive Motion:** 3D holographic poster tilt, scroll-driven sticky expertise cards, 3D skill arc carousel, and folder-fan project showcase with clickable Episode Detail modals.
+- **Resume-Aligned Sections:** About (Zoho AI Intern, MNRE/NIC Project Associate, ICSTEM 2026, Karnataka PGCET 2026), Expertise, Skills, Projects, and working Contact form.
+- **Automated Deployment:** GitHub Actions workflow deploying directly to GitHub Pages.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- **Frontend:** React 19, Vite, Tailwind CSS v4
+- **Animation:** GSAP (`ScrollTrigger`, `@gsap/react`), Framer Motion
+- **Deployment:** GitHub Actions + GitHub Pages (`base: '/portolio/'`)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Local Development
+
+```bash
+npm install
+npm run dev
+```
+
+## Production Build & Lint
+
+```bash
+npm run lint
+npm run build
+npm run preview
+```
